@@ -1,0 +1,299 @@
+.snaptask-page {
+  min-height: 100vh;
+  background: #dad4ef;
+  display: flex;
+  flex-direction: column;
+}
+
+.snaptask-container {
+  max-width: 700px; /* Slightly wider to accommodate review forms */
+  margin: 0 auto;
+  padding: 40px 30px;
+  width: 100%;
+}
+
+.snaptask-header {
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.snaptask-header h2 {
+  color: #586a6a;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.snaptask-header p {
+  color: #818d92;
+  font-size: 1.05rem;
+}
+
+/* Step Sections */
+.step-section {
+  margin-bottom: 25px;
+  transition: all 0.3s ease;
+}
+
+.step-section.compact .preview-container {
+  min-height: 150px;
+}
+.step-section.compact .image-preview {
+  max-height: 150px;
+}
+
+/* Common Card Styling */
+.snaptask-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.08);
+}
+
+.card-header-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 10px;
+}
+
+.card-header-row h3 {
+  color: #586a6a;
+  margin: 0;
+  font-size: 1.2rem;
+}
+
+/* Upload & Preview Styles */
+.upload-dropzone {
+  border: 3px dashed #dad4ef;
+  background: #fbfaff;
+  border-radius: 12px;
+  padding: 50px 20px;
+  text-align: center;
+  cursor: pointer;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 250px;
+}
+
+.upload-dropzone:hover {
+  border-color: #b9a394;
+  background: #fdfaf6;
+}
+
+.upload-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+  color: #586a6a;
+}
+
+.preview-container {
+  position: relative;
+  width: 100%;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #2c2c2c;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: min-height 0.3s ease;
+}
+
+.image-preview {
+  width: 100%;
+  max-height: 400px;
+  object-fit: contain;
+  transition: max-height 0.3s ease;
+}
+
+/* Loading Animations */
+.analyzing-loader,
+.analyzing-overlay {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 15px;
+  color: #586a6a;
+  font-weight: 600;
+}
+
+.analyzing-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background: rgba(255, 255, 255, 0.9);
+  justify-content: center;
+}
+
+.spinner {
+  border: 4px solid #dad4ef;
+  border-top: 4px solid #586a6a;
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+/* AI Results Card & Form */
+.ai-results-card {
+  border-left: 5px solid #b9a394; /* Taupe highlight */
+}
+
+.ai-status {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.ai-status h3 {
+  color: #586a6a;
+}
+
+.confidence-tag {
+  background: #dad4ef;
+  color: #586a6a;
+  font-size: 0.8rem;
+  padding: 3px 10px;
+  border-radius: 20px;
+  font-weight: bold;
+}
+
+.review-form {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.form-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #586a6a;
+}
+
+.review-form input,
+.review-form textarea,
+.review-form select {
+  width: 100%;
+  padding: 12px;
+  border: 2px solid #dad4ef;
+  border-radius: 10px;
+  font-size: 0.95rem;
+  outline: none;
+  font-family: inherit;
+}
+
+.review-form input:focus,
+.review-form textarea:focus,
+.review-form select:focus {
+  border-color: #586a6a;
+}
+
+/* Special styling for Suggested Priority to make it clear it's the AI's guess but editable */
+.priority-guess select {
+  border-color: #d4c5c7; /* Dusty rose */
+}
+
+.review-form input:disabled,
+.review-form textarea[readonly] {
+  background: #fbfaff;
+  color: #818d92;
+  border-color: #eee;
+}
+
+.form-row {
+  display: flex;
+  gap: 15px;
+}
+
+.flex-1 {
+  flex: 1;
+}
+
+/* Action Buttons */
+.snaptask-final-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 25px;
+  padding-top: 20px;
+  border-top: 1px solid #eee;
+}
+
+.confirm-btn {
+  padding: 14px 25px;
+  font-size: 1.05rem;
+  border-radius: 10px;
+  background: #586a6a;
+  color: white;
+  border: none;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.confirm-btn:hover:not(:disabled) {
+  background: #3f4e4e;
+  transform: translateY(-2px);
+}
+
+.confirm-btn:disabled {
+  background: #d4c5c7;
+  cursor: not-allowed;
+}
+
+.btn-text-only {
+  background: transparent;
+  border: none;
+  color: #818d92;
+  font-weight: 600;
+  cursor: pointer;
+}
+.btn-text-only:hover {
+  color: #c0392b; /* Red for change/clear */
+}
+
+/* Animations */
+.animation-slide-up {
+  animation: slideUp 0.4s ease-out;
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@media (max-width: 600px) {
+  .snaptask-container {
+    padding: 20px 15px;
+  }
+  .form-row {
+    flex-direction: column;
+    gap: 15px;
+  }
+}

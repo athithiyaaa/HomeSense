@@ -1,0 +1,99 @@
+.suggestion-list-wrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+.suggestion-item {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding-bottom: 15px;
+  margin-bottom: 15px;
+  border-bottom: 1px dashed #eee;
+}
+
+.suggestion-item:last-child {
+  border-bottom: none;
+  padding-bottom: 0;
+  margin-bottom: 0;
+}
+
+.suggestion-title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.suggestion-title-row h4 {
+  color: #2c2c2c;
+  font-size: 1.05rem;
+  margin: 0;
+}
+
+.suggestion-desc {
+  color: #818d92;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  margin: 0;
+}
+
+.empty-suggestion {
+  color: #818d92;
+  font-style: italic;
+  font-size: 0.95rem;
+  text-align: center;
+  padding: 20px 0;
+}
+
+/* Badges */
+.status-badge {
+  font-size: 0.75rem;
+  padding: 3px 8px;
+  border-radius: 10px;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+.status-badge.danger {
+  background: #d4c5c7;
+  color: #c0392b;
+}
+.status-badge.success {
+  background: #dad4ef;
+  color: #586a6a;
+}
+
+/* Buttons */
+.suggestion-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 5px;
+}
+
+.btn-action {
+  background: transparent;
+  color: #586a6a;
+  border: 1px solid #586a6a;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-action.primary {
+  background: #586a6a;
+  color: white;
+}
+.btn-action.primary:hover {
+  background: #3f4e4e;
+}
+
+.btn-action.secondary {
+  border-color: #d4c5c7;
+  color: #818d92;
+}
+.btn-action.secondary:hover {
+  background: #f0f0f0;
+}

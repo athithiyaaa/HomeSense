@@ -1,0 +1,237 @@
+.gamification-page {
+  min-height: 100vh;
+  background: #dad4ef;
+  display: flex;
+  flex-direction: column;
+}
+
+.gamification-container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 40px;
+  width: 100%;
+}
+
+.gamification-header {
+  margin-bottom: 40px;
+  text-align: center;
+}
+
+.gamification-header h2 {
+  color: #586a6a;
+  font-size: 2.2rem;
+  margin-bottom: 8px;
+}
+
+.gamification-header p {
+  color: #818d92;
+  font-size: 1.05rem;
+}
+
+.gamification-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 30px;
+}
+
+.left-column {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* --- Karma Card --- */
+.karma-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.karma-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.karma-header h3 {
+  color: #586a6a;
+  margin: 0;
+  font-size: 1.3rem;
+}
+
+.tier-badge {
+  color: white;
+  padding: 5px 12px;
+  border-radius: 20px;
+  font-size: 0.85rem;
+  font-weight: bold;
+}
+
+.karma-score-display {
+  text-align: center;
+  margin: 30px 0;
+}
+
+.karma-number {
+  font-size: 4rem;
+  font-weight: 800;
+  color: #586a6a;
+  line-height: 1;
+}
+
+.karma-label {
+  font-size: 1.2rem;
+  color: #b9a394;
+  font-weight: bold;
+  margin-left: 8px;
+}
+
+.karma-progress-container {
+  margin-top: 20px;
+}
+
+.progress-text {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.85rem;
+  color: #818d92;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+/* --- Info Card --- */
+.info-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.info-card h3 {
+  color: #586a6a;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+}
+
+.info-card ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.info-card li {
+  color: #818d92;
+  font-size: 0.95rem;
+  line-height: 1.4;
+}
+
+/* --- Leaderboard Card --- */
+.leaderboard-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  height: 100%;
+}
+
+.leaderboard-card h3 {
+  color: #586a6a;
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.card-subtitle {
+  color: #818d92;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.leaderboard-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.leaderboard-row {
+  display: flex;
+  align-items: center;
+  padding: 15px 20px;
+  border-radius: 12px;
+  background: #fbfaff;
+  border: 1px solid #eee;
+  transition: transform 0.2s ease;
+}
+
+.leaderboard-row:hover {
+  transform: translateX(5px);
+}
+
+.leaderboard-row.current-user-row {
+  border-color: #b9a394;
+  background: #fff;
+}
+
+.leaderboard-row.top-performer {
+  background: #fdfaf6;
+  border-color: #d4c5c7;
+  border-width: 2px;
+  box-shadow: 0 4px 10px rgba(212, 197, 199, 0.2);
+}
+
+.rank-badge {
+  font-size: 1.2rem;
+  font-weight: bold;
+  color: #818d92;
+  width: 40px;
+}
+
+.member-details {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.member-name {
+  font-size: 1.1rem;
+  color: #2c2c2c;
+  font-weight: 600;
+}
+
+.mvp-tag {
+  background: #d4c5c7; /* Dusty Rose */
+  color: #586a6a;
+  padding: 2px 8px;
+  border-radius: 10px;
+  font-size: 0.7rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.member-score {
+  font-size: 1rem;
+  color: #818d92;
+}
+
+.member-score strong {
+  font-size: 1.3rem;
+  color: #586a6a;
+}
+
+.loading-state {
+  text-align: center;
+  color: #586a6a;
+  font-weight: 600;
+  margin-top: 50px;
+}
+
+/* Mobile Responsiveness */
+@media (max-width: 900px) {
+  .gamification-grid {
+    grid-template-columns: 1fr;
+  }
+}

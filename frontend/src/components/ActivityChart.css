@@ -1,0 +1,77 @@
+.activity-chart-wrapper {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  width: 100%;
+}
+
+.activity-chart-wrapper h3 {
+  color: #586a6a;
+  font-size: 1.4rem;
+  margin-bottom: 5px;
+}
+
+.chart-subtitle {
+  color: #818d92;
+  font-size: 0.95rem;
+  margin-bottom: 25px;
+}
+
+.css-bar-chart {
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-end;
+  height: 250px;
+  padding-top: 20px;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.chart-column {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 100%;
+  width: 40px;
+}
+
+.bar-value {
+  font-size: 0.85rem;
+  font-weight: bold;
+  color: #586a6a;
+  margin-bottom: 5px;
+  height: 20px;
+}
+
+.bar-track {
+  width: 100%;
+  flex-grow: 1;
+  background: #f9f9f9;
+  border-radius: 6px 6px 0 0;
+  display: flex;
+  align-items: flex-end;
+}
+
+.bar-fill {
+  width: 100%;
+  background: #586a6a;
+  border-radius: 6px 6px 0 0;
+  transition: height 1s ease-out;
+}
+
+.chart-column:hover .bar-fill {
+  background: #b9a394; /* Taupe on hover */
+}
+
+.bar-label {
+  margin-top: 10px;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #818d92;
+}
+
+@media (max-width: 500px) {
+  .css-bar-chart {
+    overflow-x: auto;
+  }
+}

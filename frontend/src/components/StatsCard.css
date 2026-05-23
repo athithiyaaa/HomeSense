@@ -1,0 +1,52 @@
+.stats-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.highlight-card {
+  border: 2px solid #b9a394; /* Taupe highlight */
+  background: #fdfaf6;
+}
+
+.stats-label {
+  color: #818d92;
+  font-weight: 600;
+  font-size: 0.95rem;
+  text-transform: uppercase;
+  margin-bottom: 10px;
+}
+
+.stats-value {
+  font-size: 3rem;
+  font-weight: 800;
+  color: #586a6a;
+  line-height: 1;
+  margin-bottom: 10px;
+}
+
+.stats-value.text-medium {
+  font-size: 1.8rem;
+  padding: 10px 0;
+}
+
+.stats-subtext {
+  font-size: 0.9rem;
+  color: #818d92;
+  font-weight: 500;
+}
+
+.stats-subtext.trend-up {
+  color: #586a6a;
+  font-weight: bold;
+  background: #dad4ef;
+  padding: 3px 10px;
+  border-radius: 12px;
+}

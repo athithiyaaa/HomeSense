@@ -1,0 +1,216 @@
+.members-page {
+  min-height: 100vh;
+  background: #dad4ef;
+  display: flex;
+  flex-direction: column;
+}
+
+.members-container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 30px;
+  width: 100%;
+}
+
+.members-header {
+  margin-bottom: 30px;
+}
+
+.members-header h2 {
+  color: #586a6a;
+  font-size: 2rem;
+  margin-bottom: 5px;
+}
+
+.members-header p {
+  color: #818d92;
+  font-size: 1.05rem;
+}
+
+/* AI Panel */
+.members-ai-panel {
+  background: #ffffff;
+  border-left: 5px solid #b9a394; /* Taupe highlight */
+  padding: 20px 25px;
+  border-radius: 12px;
+  margin-bottom: 40px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.members-ai-panel h3 {
+  color: #586a6a;
+  margin-bottom: 15px;
+  font-size: 1.2rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.members-ai-panel ul {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.members-ai-panel li {
+  color: #586a6a;
+  background: #fbfaff;
+  padding: 12px 15px;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  font-weight: 500;
+}
+
+/* Members Grid */
+.members-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 25px;
+}
+
+/* Member Card */
+.member-card {
+  background: white;
+  padding: 25px;
+  border-radius: 16px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.04);
+  display: flex;
+  flex-direction: column;
+}
+
+.member-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-bottom: 25px;
+}
+
+.member-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.avatar {
+  width: 50px;
+  height: 50px;
+  background: #586a6a;
+  color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+.member-info h3 {
+  color: #2c2c2c;
+  font-size: 1.2rem;
+  margin-bottom: 4px;
+}
+
+.role-badge {
+  font-size: 0.75rem;
+  padding: 3px 10px;
+  border-radius: 12px;
+  font-weight: bold;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.role-badge.admin {
+  background: #d4c5c7; /* Dusty Rose */
+  color: #586a6a;
+}
+
+.role-badge.member {
+  background: #dad4ef; /* Lavender */
+  color: #586a6a;
+}
+
+/* Stats Section */
+.member-stats {
+  background: #f9f9f9;
+  padding: 15px;
+  border-radius: 12px;
+  margin-bottom: 20px;
+  flex-grow: 1;
+}
+
+.stat-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 0.9rem;
+  color: #818d92;
+}
+
+.stat-row strong {
+  color: #586a6a;
+  font-size: 1.1rem;
+}
+
+.contribution-row {
+  margin-bottom: 5px;
+  margin-top: 15px;
+}
+
+/* Custom Progress Bar for Workload Visualization */
+.progress-bar-bg {
+  width: 100%;
+  height: 8px;
+  background: #dad4ef;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: #b9a394; /* Taupe */
+  border-radius: 10px;
+  transition: width 0.5s ease-in-out;
+}
+
+/* Admin Controls */
+.admin-controls {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid #eee;
+  padding-top: 15px;
+}
+
+.admin-controls button {
+  flex: 1;
+  padding: 8px;
+  border-radius: 8px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.btn-promote {
+  background: transparent;
+  border: 1px solid #586a6a;
+  color: #586a6a;
+}
+
+.btn-promote:hover {
+  background: #586a6a;
+  color: white;
+}
+
+.btn-remove {
+  background: transparent;
+  border: 1px solid #d4c5c7;
+  color: #d4c5c7;
+}
+
+.btn-remove:hover {
+  background: #d4c5c7;
+  color: white;
+}

@@ -1,0 +1,161 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  min-height: 100vh; /* Changed from height: 100% */
+  /* overflow: hidden;  <-- DELETED! */
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  background: #dad4ef;
+}
+
+/* Wrapper */
+.landing-wrapper {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Top Navigation */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #586a6a;
+}
+
+.nav-buttons {
+  display: flex;
+  gap: 15px;
+  align-items: center; /* Adds vertical centering to the container */
+}
+/* Main Content */
+.landing-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding: 0 80px;
+  text-align: center;
+}
+
+/* Hero */
+.hero-section {
+  margin-bottom: 50px;
+}
+
+.app-title {
+  font-size: 2.5rem;
+  font-weight: 700;
+  color: #586a6a;
+  margin-bottom: 10px;
+}
+
+.tagline {
+  font-size: 1.1rem;
+  color: #818d92;
+}
+
+/* Content Grid */
+.content-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.5fr;
+  gap: 40px;
+  align-items: center;
+}
+
+/* Problem Card */
+.problem-card {
+  background: #d4c5c7;
+  padding: 30px;
+  border-radius: 16px;
+  text-align: left;
+  color: #2c2c2c;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.05);
+}
+
+.problem-card h2 {
+  margin-bottom: 15px;
+  color: #586a6a;
+}
+
+/* Feature Cards */
+.feature-cards {
+  display: flex;
+  gap: 20px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 25px;
+  border-radius: 16px;
+  flex: 1;
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+  transition: 0.3s ease;
+}
+
+.card h3 {
+  color: #586a6a;
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: #818d92;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+/* Buttons */
+/* Buttons */
+/* Buttons */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px; /* Removed top/bottom padding, relying on height instead */
+  height: 44px; /* Forces both buttons to be exactly this tall */
+  border-radius: 30px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+  font-size: 0.9rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+  font-family: inherit;
+  box-sizing: border-box; /* Crucial for keeping borders inside the height */
+  line-height: 1; /* Stops text from floating upward */
+}
+/* Primary Button */
+.btn-primary {
+  background: #586a6a;
+  color: white;
+  /* border is inherited from .btn as transparent! */
+}
+
+.btn-primary:hover {
+  background: #818d92;
+}
+
+/* Secondary Button */
+.btn-secondary {
+  background: transparent;
+  border-color: #586a6a; /* Just changes the transparent border to colored */
+  color: #586a6a;
+}
+
+.btn-secondary:hover {
+  background: #586a6a;
+  color: white;
+}

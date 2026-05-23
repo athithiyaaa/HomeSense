@@ -1,0 +1,157 @@
+html,
+body,
+#root {
+  min-height: 100vh;
+  width: 100%; /* Forces it to fill the screen */
+  max-width: none !important; /* Overrides Vite's default max-width */
+  margin: 0;
+  padding: 0;
+  display: block !important; /* Overrides Vite's default flex layout */
+  font-family: "Segoe UI", sans-serif;
+}
+
+/* Page Layout */
+.auth-page {
+  height: 100vh;
+  background: #dad4ef;
+  display: flex;
+  flex-direction: column;
+}
+
+/* Navbar */
+.auth-page .top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.auth-page .logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #586a6a;
+  text-decoration: none;
+}
+
+.auth-page .btn-secondary {
+  padding: 8px 22px;
+  border-radius: 25px;
+  border: 2px solid #586a6a;
+  background: transparent;
+  color: #586a6a;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.3s ease;
+}
+
+.auth-page .btn-secondary:hover {
+  background: #586a6a;
+  color: white;
+}
+
+/* Centering */
+.auth-page .center-area {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.auth-page .auth-card {
+  width: 500px;
+  background: #ffffff;
+
+  padding: 25px;
+  padding-top: 25px;
+  padding-bottom: 20px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.08);
+  text-align: center;
+}
+
+.auth-page .auth-card h2 {
+  color: #586a6a;
+  margin-bottom: 6px;
+}
+
+.auth-page .auth-subtitle {
+  color: #818d92;
+  margin-bottom: 25px;
+  font-size: 0.95rem;
+}
+
+/* Form */
+.auth-page .auth-form {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  text-align: left;
+}
+
+.auth-page .input-group label {
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: #586a6a;
+  margin-bottom: 6px;
+  display: block;
+}
+
+.auth-page .input-group input {
+  width: 100%;
+  padding: 12px 15px;
+  border: 2px solid #dad4ef;
+  border-radius: 10px;
+  font-size: 1rem;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+.auth-page .input-group input:focus {
+  border-color: #586a6a;
+}
+
+/* Buttons */
+.auth-page .btn-primary {
+  /* margin-top: 10px; */
+  padding: 13px;
+  border: none;
+  border-radius: 30px;
+  background: #586a6a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.auth-page .btn-primary:hover {
+  background: #3f4e4e;
+}
+
+/* Error */
+.auth-page .error-message {
+  background: #d4c5c7;
+  color: #586a6a;
+  padding: 5px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+/* Footer */
+.auth-page .auth-footer {
+  margin-top: 20px;
+  font-size: 0.9rem;
+  color: #818d92;
+  text-align: center;
+}
+
+.auth-page .auth-footer a {
+  color: #586a6a;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.auth-page .auth-footer a:hover {
+  text-decoration: underline;
+}

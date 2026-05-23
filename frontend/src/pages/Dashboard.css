@@ -1,0 +1,373 @@
+.dashboard-page {
+  min-height: 100vh;
+  background: linear-gradient(135deg, #dad4ef 0%, #d4c5c7 100%);
+  display: flex;
+  flex-direction: column;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.dashboard-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 40px 30px;
+  width: 100%;
+}
+
+.dashboard-header h2 {
+  font-size: 2.2rem;
+  color: #586a6a;
+}
+
+.dashboard-header p {
+  color: #818d92;
+  margin-bottom: 40px;
+}
+
+/* NAV */
+.top-nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 25px 60px;
+}
+
+.logo {
+  font-size: 1.6rem;
+  font-weight: 700;
+  color: #586a6a;
+  text-decoration: none;
+}
+
+.btn-secondary {
+  padding: 8px 22px;
+  border-radius: 25px;
+  border: 2px solid #586a6a;
+  background: transparent;
+  color: #586a6a;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* STATS */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 40px;
+}
+
+.stat-card {
+  background: white;
+  padding: 25px;
+  border-radius: 18px;
+  text-align: center;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+}
+
+/* GRID */
+.dashboard-content-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 35px;
+}
+
+/* CARDS */
+.quick-add-card,
+.task-list-card {
+  background: white;
+  padding: 30px;
+  border-radius: 18px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.07);
+  margin-bottom: 25px;
+}
+
+.quick-add-card h3 {
+  padding-bottom: 5px;
+}
+
+.quick-add-form {
+  display: flex;
+  gap: 15px;
+}
+
+.quick-add-form input {
+  flex: 1;
+  padding: 14px;
+  border: 2px solid #dad4ef;
+  border-radius: 10px;
+}
+
+.btn-primary {
+  padding: 14px 22px;
+  border: none;
+  border-radius: 25px;
+  background: #586a6a;
+  color: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* TASK HEADER */
+.task-list-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.view-all-btn {
+  background: transparent;
+  border: none;
+  color: #586a6a;
+  font-weight: 600;
+  cursor: pointer;
+  font-size: 0.9rem;
+}
+
+.view-all-btn:hover {
+  text-decoration: underline;
+}
+
+/* TASK ITEMS */
+.task-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.task-item {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px;
+  background: #f9f9fc;
+  border-radius: 12px;
+}
+
+.task-item.completed {
+  opacity: 0.6;
+}
+
+.task-info {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.priority-badge {
+  padding: 6px 12px;
+  border-radius: 20px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  text-transform: uppercase;
+}
+
+.priority-badge.high {
+  background: #d4c5c7;
+}
+
+.priority-badge.medium {
+  background: #dad4ef;
+}
+
+.priority-badge.low {
+  background: #f0f0f0;
+}
+
+/* AI CARD */
+.ai-card {
+  background: #586a6a;
+  color: white;
+  padding: 30px;
+  border-radius: 18px;
+}
+
+.ai-card h3 {
+  padding-bottom: 5px;
+}
+
+.ai-subtitle {
+  font-size: 0.85rem;
+  margin-bottom: 20px;
+  color: #d4c5c7;
+}
+
+.insight-list {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.insight-item {
+  background: rgba(255, 255, 255, 0.1);
+  padding: 12px;
+  border-radius: 10px;
+}
+
+/* RESPONSIVE */
+@media (max-width: 1000px) {
+  .stats-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .dashboard-content-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* NAVBAR */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 25px;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+  color: #586a6a;
+  transition: 0.3s;
+}
+
+.nav-links button:hover {
+  color: #000;
+  transform: translateY(-2px);
+}
+
+/* PROFILE */
+.profile-wrapper {
+  position: relative;
+}
+
+.profile-icon {
+  font-size: 1.5rem;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.profile-icon:hover {
+  transform: scale(1.1);
+}
+
+.dropdown {
+  position: absolute;
+  top: 45px;
+  right: 0;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+  padding: 10px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  transform: translateY(-10px);
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+.dropdown.show {
+  opacity: 1;
+  transform: translateY(0);
+  pointer-events: auto;
+}
+
+.dropdown button {
+  background: none;
+  border: none;
+  text-align: left;
+  padding: 8px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.dropdown button:hover {
+  background: #dad4ef;
+}
+
+/* CLICKABLE CARDS */
+.clickable {
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.clickable:hover {
+  transform: translateY(-6px) scale(1.02);
+  box-shadow: 0 25px 45px rgba(0, 0, 0, 0.15);
+}
+
+/* Dropdown Container */
+.nav-dropdown {
+  position: relative;
+  display: inline-block;
+}
+
+/* The Button triggering the dropdown */
+.dropdown-btn {
+  background-color: transparent;
+  color: #586a6a; /* Dark Teal */
+  border: 2px solid #586a6a;
+  padding: 8px 20px;
+  font-size: 1rem;
+  font-weight: 600;
+  border-radius: 25px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.dropdown-btn:hover {
+  background-color: #586a6a;
+  color: white;
+}
+
+/* Dropdown Content (Hidden by Default) */
+.dropdown-content {
+  display: none;
+  position: absolute;
+  right: 0; /* Aligns dropdown to the right edge of the button */
+  background-color: #ffffff;
+  min-width: 180px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  overflow: hidden;
+  z-index: 100;
+  margin-top: 10px;
+}
+
+/* Links inside the dropdown */
+.dropdown-content a {
+  color: #586a6a;
+  padding: 12px 16px;
+  text-decoration: none;
+  display: block;
+  font-weight: 500;
+  transition: background-color 0.2s;
+}
+
+/* Hover effect on links */
+.dropdown-content a:hover {
+  background-color: #fbfaff;
+  color: #b9a394; /* Taupe highlight */
+}
+
+/* Show the dropdown menu on hover */
+.nav-dropdown:hover .dropdown-content {
+  display: block;
+  animation: fadeIn 0.2s ease-in-out;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
